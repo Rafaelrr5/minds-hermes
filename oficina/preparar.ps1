@@ -61,7 +61,7 @@ function Instalar-Uma-Vez {
 
 function Instalar-Hermes {
     $build = [Environment]::OSVersion.Version.Build
-    if ($build -lt 17763) { Para "Este Windows é antigo demais (build $build). Avise no grupo: você faz a oficina em dupla."; return $false }
+    if ($build -lt 17763) { Para "Este Windows é antigo demais (build $build). Avise o Rafael no privado: você faz a oficina em dupla."; return $false }
     $livreGB = [math]::Floor((Get-Item $env:LOCALAPPDATA).PSDrive.Free / 1GB)
     if ($livreGB -lt 6) { Para "Falta espaço: há $livreGB GB livres e o Hermes precisa de 6 GB. Libere espaço e rode de novo."; return $false }
     Ok "Espaço livre: $livreGB GB"
@@ -212,7 +212,7 @@ function Preparar-Hermes {
     if (-not (Conferir-Instalacao)) {
         Faz "A conferência achou um problema. Vou refazer a instalação uma vez."
         if (-not ((Tentar 'A instalação do Hermes' 4 { Instalar-Uma-Vez }) -and (Conferir-Instalacao))) {
-            Para "A instalação não ficou certa. Mande um print desta tela no grupo."; return
+            Para "A instalação não ficou certa. Mande um print desta tela para o Rafael, no privado."; return
         }
     }
     Configurar
@@ -220,9 +220,8 @@ function Preparar-Hermes {
     if (Conectar-Conta) {
         Ok "Tudo pronto e conectado. Abra uma janela nova do PowerShell e digite: hermes"
     } else {
-        Ok "Tudo instalado. Falta só conectar sua conta, o que leva 2 minutos na oficina:"
-        Ok "lá você cola este mesmo comando de novo e escolhe ChatGPT, Claude ou Gemini."
+        Ok "Tudo instalado. Falta só conectar sua conta, o que fazemos juntos na oficina."
     }
-    Ok "Mande um print desta tela no grupo."
+    Ok "Mande um print desta tela para o Rafael, no privado."
 }
 Preparar-Hermes

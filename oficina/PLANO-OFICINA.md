@@ -1,8 +1,8 @@
 # Oficina Hermes: plano revisto
 
-Duração: 2 horas. Meta: em 1h30 cada pessoa sai com o Hermes funcionando, conectado a um
-provedor, com a apresentação feita, as habilidades do Minds e o cérebro instalados. Os 30
-minutos finais ficam para casos de uso. Os números citados aqui estão em
+Duração: 2 horas. Foco, nesta ordem: conferir a instalação, conectar a conta, rodar a
+habilidade de boas-vindas e ligar o Telegram. Se sobrar tempo, mostrar (sem fazer) como levar o
+Telegram para a nuvem da Oracle, que é opcional e acontece num encontro à parte. Os números citados aqui estão em
 `RESULTADOS-TESTES.md`.
 
 ## A mudança principal: instalar antes da oficina
@@ -25,7 +25,8 @@ internet cortada no meio da instalação (`RESULTADOS-TESTES.md`, quarta rodada)
 
 No fim, se houver alguém na frente, ele oferece o login do ChatGPT (1), do Claude (2) ou do Gemini (3); sem
 resposta em 2 minutos, termina sozinho com "Tudo instalado. Falta só conectar sua conta".
-Cada pessoa manda no grupo o print da tela final. Esses prints viram a lista de prontos.
+Cada pessoa manda o print da tela final para o Rafael, no privado. Esses prints viram a lista de
+prontos. Ninguém cola o comando de novo na oficina, a não ser quem ainda não instalou.
 
 ### 1 dia antes: plantão online de 30 minutos
 
@@ -35,7 +36,7 @@ Para quem travou. Quem continuar sem instalar fica marcado como "instala na ofic
 
 | Situação | O que fazer |
 |---|---|
-| Instalou em casa | Começa direto pela parte do provedor |
+| Instalou em casa | Confere e segue para a conta |
 | Windows, Linux ou Mac com chip Apple, mas não instalou | Instala na oficina pela rede reserva, no máximo 5 pessoas |
 | Mac Intel | **Não instala hoje** (testado). Faz a oficina em dupla com quem instalou |
 | Menos de 6 GB livres no disco | Libera espaço antes ou faz em dupla |
@@ -56,14 +57,39 @@ M1/M2/M3/M4", instala. Se aparecer "Processador Intel", fica em dupla.
 | Tempo | Bloco | Resultado esperado |
 |---|---|---|
 | 0:00 – 0:10 | Abertura e demonstração ao vivo do resultado final | A turma vê aonde vai chegar |
-| 0:10 – 0:20 | Conferência: cada um abre o terminal e roda `hermes --version` | Grupos separados: prontos, atrasados, duplas |
-| 0:20 – 0:45 | Quem não conectou em casa roda o mesmo comando de novo: ele pula a instalação e abre o login. Enquanto isso, os atrasados instalam pela rede reserva | Hermes respondendo um "oi" |
-| 0:45 – 1:15 | `/boas-vindas`: segurança, idioma, três habilidades e entrevista | O Hermes sabe quem a pessoa é |
-| 1:15 – 1:30 | Cérebro: guardar dois fatos da própria rotina e buscar um deles | Memória longa funcionando |
-| 1:30 – 2:00 | Casos de uso, Telegram, testes e outros provedores | Primeira tarefa real |
+| 0:10 – 0:25 | Conferência: cada um abre o terminal e roda `hermes --version`; atrasados instalam pela rede reserva | Grupos separados: prontos, atrasados, duplas |
+| 0:25 – 0:45 | Conectar a conta: `hermes auth add <conta>` e `hermes model`, ou pela tela (`hermes dashboard` → KEYS → LOGIN / chave; MODELS) | Hermes respondendo um "oi" |
+| 0:45 – 1:15 | `/boas-vindas`: segurança, idioma, habilidades e entrevista | O Hermes sabe quem a pessoa é |
+| 1:15 – 1:45 | Telegram pelo QR: `hermes dashboard` → CHANNELS → Telegram → CREATE WITH QR (ou `hermes gateway setup` → Telegram → 1). O Hermes cria o bot, descobre o usuário e autoriza só a pessoa; depois ela pede ao Hermes para ligar o atendente | Mensagem pelo celular respondida |
+| 1:45 – 2:00 | Se sobrar tempo: mostrar o vídeo da nuvem Oracle (opcional, feito à parte) e combinar o encontro | Quem quiser sabe o próximo passo |
 
 Avisar no bloco das 0:10: o `hermes doctor` mostra "Found 5 issues" mesmo quando está tudo
 certo, porque ainda não há provedor configurado.
+
+Ninguém cria bot no BotFather nem copia chave ou número de usuário: o QR faz isso. A chave do
+bot fica só no computador da pessoa. Conferido em 20/10/2026 no painel da versão 0.22.2: a página
+CHANNELS → Telegram mostra o QR (válido por 30 minutos) e a KEYS tem LOGIN para ChatGPT; Claude
+entra só pelo terminal (`hermes auth add anthropic`).
+
+## Nuvem Oracle (opcional, à parte)
+
+Vídeo: `video/hermes-na-nuvem-oracle.mp4` (1min43). Parâmetros conferidos na página Always Free
+Resources da Oracle em 20/10/2026:
+
+| Campo | Valor |
+|---|---|
+| Região | a de casa, escolhida no cadastro: Brazil East (Sao Paulo). Recursos grátis só existem nela |
+| Image | Canonical Ubuntu 24.04 |
+| Shape | Ampere → VM.Standard.A1.Flex (selo Always Free-eligible) |
+| OCPUs / memória | 2 e 12 GB. O limite grátis da conta é 4 OCPUs e 24 GB no Ampere |
+| Rede | nova VCN com sub-rede pública, IPv4 público automático |
+| SSH | Generate a key pair for me; salvar a chave privada |
+| Boot volume | padrão de 50 GB (grátis até 200 GB somando todos) |
+
+Erro "Out of host capacity": falta de máquina grátis na região; tentar outro Availability
+Domain ou mais tarde. A Oracle pode recolher máquina Always Free ociosa por 7 dias (CPU, rede e
+memória abaixo de 20%). Na máquina: entrar por SSH, colar o comando do Linux, conectar a conta e
+o Telegram. No computador, parar o atendente do Telegram: um bot só aceita um atendente.
 
 ## Provedores (padrão: OpenAI, Anthropic e Gemini)
 

@@ -14,7 +14,7 @@ Prefere ver? Vídeo de 1 minuto: [instalar-hermes.mp4](video/instalar-hermes.mp4
 
 - Deixe pelo menos **6 GB livres** no disco. Se faltar espaço, o próprio comando avisa.
 - Se o seu computador é um **Mac com processador Intel**, o comando avisa que não dá para
-  instalar. Nesse caso, avise no grupo: você faz a oficina em dupla.
+  instalar. Nesse caso, avise o Rafael no privado: você faz a oficina em dupla.
 
 ## Antes de rodar, tenha uma destas contas
 
@@ -73,12 +73,24 @@ Você não precisa responder nada. O comando:
 
 No fim, se você estiver na frente do computador, ele oferece conectar sua conta do ChatGPT
 (1), do Claude (2) ou do Gemini (3). Se ninguém responder em 2 minutos, ele termina sozinho com
-`[ok] Tudo instalado. Falta só conectar sua conta`. **Mande um print dessa tela no grupo.**
+`[ok] Tudo instalado. Falta só conectar sua conta`. **Mande um print dessa tela para o Rafael, no privado.**
 
-A conta é conectada na oficina, em 2 minutos: você cola o mesmo comando de novo e escolhe
-1, 2 ou 3. Rodar o comando de novo é seguro: ele não baixa nada outra vez.
+Se não conectou a conta em casa, tudo bem: a gente conecta junto na oficina. Se o comando parar
+no meio, rode de novo: ele não baixa outra vez o que já baixou.
 
 ## Se travar
 
-Mande no grupo um print da tela inteira, com a última mensagem visível. Na véspera da
+Mande para o Rafael, no privado, um print da tela inteira, com a última mensagem visível. Na véspera da
 oficina tem plantão online de 30 minutos para resolver.
+
+## Depois da oficina (opcional): o Hermes na nuvem
+
+Na oficina o Telegram responde enquanto o seu computador está ligado. Quem quiser que ele
+responda 24 horas pode levar o Hermes para uma máquina grátis da Oracle Cloud, num encontro à
+parte. Vídeo com os parâmetros exatos: [hermes-na-nuvem-oracle.mp4](video/hermes-na-nuvem-oracle.mp4)
+
+- Região: Brazil East (Sao Paulo), escolhida no cadastro (não muda depois).
+- Image: Canonical Ubuntu 24.04. Shape: Ampere, VM.Standard.A1.Flex, 2 OCPUs e 12 GB.
+- Rede com IP público automático; chave SSH gerada pela Oracle (guarde o arquivo).
+- Disco: o padrão, 50 GB. Tudo com o selo Always Free-eligible.
+

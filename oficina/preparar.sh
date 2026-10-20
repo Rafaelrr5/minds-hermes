@@ -81,8 +81,8 @@ pecas() {
     if git --version >/dev/null 2>&1 && xcode-select -p >/dev/null 2>&1; then ok "git já disponível"; return 0; fi
     if [ -x "$HOME/.local/bin/git" ] && git --version >/dev/null 2>&1; then ok "git já disponível"; return 0; fi
     faz "Baixando o git (uns 40 MB), sem precisar das ferramentas de desenvolvedor da Apple"
-    ferramentas_proprias git || para "Não consegui baixar o git. Mande um print desta tela no grupo."
-    git --version >/dev/null 2>&1 || para "O git baixado não abriu. Mande um print desta tela no grupo."
+    ferramentas_proprias git || para "Não consegui baixar o git. Mande um print desta tela para o Rafael, no privado."
+    git --version >/dev/null 2>&1 || para "O git baixado não abriu. Mande um print desta tela para o Rafael, no privado."
     ok "git pronto"
     return 0
   fi
@@ -106,7 +106,7 @@ pecas() {
     para "Falta uma peça do sistema (libatomic) que só o administrador do computador instala. Peça para ele rodar: sudo apt install libatomic1 (ou o equivalente) e rode este comando de novo."
   fi
   faz "Baixando$FALTA na sua pasta, sem precisar de senha"
-  ferramentas_proprias $FALTA || para "Não consegui baixar:$FALTA. Mande um print desta tela no grupo."
+  ferramentas_proprias $FALTA || para "Não consegui baixar:$FALTA. Mande um print desta tela para o Rafael, no privado."
   ok "Pronto:$FALTA"
 }
 
@@ -120,7 +120,7 @@ instalar_hermes_uma_vez() {
 
 instalar() {
   if [ "$SO" = Darwin ] && [ "$ARQ" != arm64 ]; then
-    para "Este Mac tem processador Intel. Hoje o Hermes não instala nele. Avise no grupo: você faz a oficina em dupla."
+    para "Este Mac tem processador Intel. Hoje o Hermes não instala nele. Avise o Rafael no privado: você faz a oficina em dupla."
   fi
   LIVRE_MB=$(df -Pm "$HOME" | awk 'NR==2 {print $4}')
   [ "${LIVRE_MB:-0}" -lt 6000 ] && para "Falta espaço: há $((LIVRE_MB / 1024)) GB livres e o Hermes precisa de 6 GB. Libere espaço e rode de novo."
@@ -233,7 +233,7 @@ main() {
   if ! conferir; then
     faz "A conferência achou um problema. Vou refazer a instalação uma vez."
     tentar "A instalação do Hermes" 4 instalar_hermes_uma_vez && conferir \
-      || para "A instalação não ficou certa. Mande um print desta tela no grupo."
+      || para "A instalação não ficou certa. Mande um print desta tela para o Rafael, no privado."
   fi
   configurar
   if conectar; then
@@ -241,9 +241,8 @@ main() {
     ok "Tudo pronto e conectado. Abra uma janela nova do terminal e digite: hermes"
   else
     echo ""
-    ok "Tudo instalado. Falta só conectar sua conta, o que leva 2 minutos na oficina:"
-    ok "lá você cola este mesmo comando de novo e escolhe ChatGPT, Claude ou Gemini."
+    ok "Tudo instalado. Falta só conectar sua conta, o que fazemos juntos na oficina."
   fi
-  ok "Mande um print desta tela no grupo."
+  ok "Mande um print desta tela para o Rafael, no privado."
 }
 main "$@"
