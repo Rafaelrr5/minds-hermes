@@ -1,0 +1,488 @@
+﻿
+  Preparando o computador para o Hermes. Pode deixar rodando: não precisa responder nada.
+
+  [ok] Espaço livre: 26 GB
+  [ok] Não precisa instalar mais nada: o Hermes traz tudo o que usa
+  [..] Instalando o Hermes. Leva de 5 a 30 minutos, conforme a internet. Pode deixar baixando.
+
++---------------------------------------------------------+
+|             * Hermes Agent Installer                    |
++---------------------------------------------------------+
+|  An open source AI agent by Nous Research.              |
++---------------------------------------------------------+
+
+-> installing git 2.56.1+1 (win32-x64)
+[OK] prerequisites ok (git)
+-> Installing the latest stable release (v1.0.8); -Channel main follows every commit
+  Cloning repository (main) into C:\Users\alunolimpo\AppData\Local\hermes\hermes-agent            
+  Cloning repository (main) into C:\Users\alunolimpo\AppData\Local\hermes\hermes-agent: Cloning in
+  Cloning repository (main) into C:\Users\alunolimpo\AppData\Local\hermes\hermes-agent: remote: En
+  Cloning repository (main) into C:\Users\alunolimpo\AppData\Local\hermes\hermes-agent: remote: En
+  Cloning repository (main) into C:\Users\alunolimpo\AppData\Local\hermes\hermes-agent: remote: Co
+  Cloning repository (main) into C:\Users\alunolimpo\AppData\Local\hermes\hermes-agent: remote: Co
+  Cloning repository (main) into C:\Users\alunolimpo\AppData\Local\hermes\hermes-agent: remote: Co
+  Cloning repository (main) into C:\Users\alunolimpo\AppData\Local\hermes\hermes-agent: remote: Co
+  Cloning repository (main) into C:\Users\alunolimpo\AppData\Local\hermes\hermes-agent: remote: Co
+  Cloning repository (main) into C:\Users\alunolimpo\AppData\Local\hermes\hermes-agent: remote: Co
+  Cloning repository (main) into C:\Users\alunolimpo\AppData\Local\hermes\hermes-agent: remote: Co
+  Cloning repository (main) into C:\Users\alunolimpo\AppData\Local\hermes\hermes-agent: remote: Co
+  Cloning repository (main) into C:\Users\alunolimpo\AppData\Local\hermes\hermes-agent: remote: Co
+  Cloning repository (main) into C:\Users\alunolimpo\AppData\Local\hermes\hermes-agent: remote: Co
+  Cloning repository (main) into C:\Users\alunolimpo\AppData\Local\hermes\hermes-agent: remote: Co
+  Cloning repository (main) into C:\Users\alunolimpo\AppData\Local\hermes\hermes-agent: remote: Co
+  Cloning repository (main) into C:\Users\alunolimpo\AppData\Local\hermes\hermes-agent: remote: Co
+  Cloning repository (main) into C:\Users\alunolimpo\AppData\Local\hermes\hermes-agent: remote: Co
+  Cloning repository (main) into C:\Users\alunolimpo\AppData\Local\hermes\hermes-agent: remote: Co
+  Cloning repository (main) into C:\Users\alunolimpo\AppData\Local\hermes\hermes-agent: remote: Co
+  Cloning repository (main) into C:\Users\alunolimpo\AppData\Local\hermes\hermes-agent: remote: Co
+  Cloning repository (main) into C:\Users\alunolimpo\AppData\Local\hermes\hermes-agent: remote: Co
+  Cloning repository (main) into C:\Users\alunolimpo\AppData\Local\hermes\hermes-agent: remote: Co
+  Cloning repository (main) into C:\Users\alunolimpo\AppData\Local\hermes\hermes-agent: remote: Co
+  Cloning repository (main) into C:\Users\alunolimpo\AppData\Local\hermes\hermes-agent: remote: Co
+  Cloning repository (main) into C:\Users\alunolimpo\AppData\Local\hermes\hermes-agent: remote: Co
+  Cloning repository (main) into C:\Users\alunolimpo\AppData\Local\hermes\hermes-agent: remote: Co
+  Cloning repository (main) into C:\Users\alunolimpo\AppData\Local\hermes\hermes-agent: remote: Co
+  Cloning repository (main) into C:\Users\alunolimpo\AppData\Local\hermes\hermes-agent: remote: Co
+  Cloning repository (main) into C:\Users\alunolimpo\AppData\Local\hermes\hermes-agent: remote: Co
+  Cloning repository (main) into C:\Users\alunolimpo\AppData\Local\hermes\hermes-agent: remote: Co
+  Cloning repository (main) into C:\Users\alunolimpo\AppData\Local\hermes\hermes-agent: remote: Co
+  Cloning repository (main) into C:\Users\alunolimpo\AppData\Local\hermes\hermes-agent: remote: Co
+  Cloning repository (main) into C:\Users\alunolimpo\AppData\Local\hermes\hermes-agent: remote: Co
+  Cloning repository (main) into C:\Users\alunolimpo\AppData\Local\hermes\hermes-agent: remote: Co
+  Cloning repository (main) into C:\Users\alunolimpo\AppData\Local\hermes\hermes-agent: remote: Co
+  Cloning repository (main) into C:\Users\alunolimpo\AppData\Local\hermes\hermes-agent: remote: Co
+  Cloning repository (main) into C:\Users\alunolimpo\AppData\Local\hermes\hermes-agent: remote: Co
+  Cloning repository (main) into C:\Users\alunolimpo\AppData\Local\hermes\hermes-agent: remote: Co
+  Cloning repository (main) into C:\Users\alunolimpo\AppData\Local\hermes\hermes-agent: remote: Co
+  Cloning repository (main) into C:\Users\alunolimpo\AppData\Local\hermes\hermes-agent: remote: Co
+  Cloning repository (main) into C:\Users\alunolimpo\AppData\Local\hermes\hermes-agent: remote: Co
+  Cloning repository (main) into C:\Users\alunolimpo\AppData\Local\hermes\hermes-agent: remote: Co
+  Cloning repository (main) into C:\Users\alunolimpo\AppData\Local\hermes\hermes-agent: remote: Co
+  Cloning repository (main) into C:\Users\alunolimpo\AppData\Local\hermes\hermes-agent: remote: Co
+  Cloning repository (main) into C:\Users\alunolimpo\AppData\Local\hermes\hermes-agent: remote: Co
+  Cloning repository (main) into C:\Users\alunolimpo\AppData\Local\hermes\hermes-agent: remote: Co
+  Cloning repository (main) into C:\Users\alunolimpo\AppData\Local\hermes\hermes-agent: remote: Co
+  Cloning repository (main) into C:\Users\alunolimpo\AppData\Local\hermes\hermes-agent: remote: Co
+  Cloning repository (main) into C:\Users\alunolimpo\AppData\Local\hermes\hermes-agent: remote: Co
+  Cloning repository (main) into C:\Users\alunolimpo\AppData\Local\hermes\hermes-agent: remote: Co
+  Cloning repository (main) into C:\Users\alunolimpo\AppData\Local\hermes\hermes-agent: remote: Co
+  Cloning repository (main) into C:\Users\alunolimpo\AppData\Local\hermes\hermes-agent: remote: Co
+  Cloning repository (main) into C:\Users\alunolimpo\AppData\Local\hermes\hermes-agent: remote: Co
+  Cloning repository (main) into C:\Users\alunolimpo\AppData\Local\hermes\hermes-agent: remote: Co
+  Cloning repository (main) into C:\Users\alunolimpo\AppData\Local\hermes\hermes-agent: remote: Co
+  Cloning repository (main) into C:\Users\alunolimpo\AppData\Local\hermes\hermes-agent: remote: Co
+  Cloning repository (main) into C:\Users\alunolimpo\AppData\Local\hermes\hermes-agent: remote: Co
+  Cloning repository (main) into C:\Users\alunolimpo\AppData\Local\hermes\hermes-agent: remote: Co
+  Cloning repository (main) into C:\Users\alunolimpo\AppData\Local\hermes\hermes-agent: remote: Co
+  Cloning repository (main) into C:\Users\alunolimpo\AppData\Local\hermes\hermes-agent: remote: Co
+  Cloning repository (main) into C:\Users\alunolimpo\AppData\Local\hermes\hermes-agent: remote: Co
+  Cloning repository (main) into C:\Users\alunolimpo\AppData\Local\hermes\hermes-agent: remote: Co
+  Cloning repository (main) into C:\Users\alunolimpo\AppData\Local\hermes\hermes-agent: remote: Co
+  Cloning repository (main) into C:\Users\alunolimpo\AppData\Local\hermes\hermes-agent: remote: Co
+  Cloning repository (main) into C:\Users\alunolimpo\AppData\Local\hermes\hermes-agent: remote: Co
+  Cloning repository (main) into C:\Users\alunolimpo\AppData\Local\hermes\hermes-agent: remote: Co
+  Cloning repository (main) into C:\Users\alunolimpo\AppData\Local\hermes\hermes-agent: remote: Co
+  Cloning repository (main) into C:\Users\alunolimpo\AppData\Local\hermes\hermes-agent: remote: Co
+  Cloning repository (main) into C:\Users\alunolimpo\AppData\Local\hermes\hermes-agent: remote: Co
+  Cloning repository (main) into C:\Users\alunolimpo\AppData\Local\hermes\hermes-agent: remote: Co
+  Cloning repository (main) into C:\Users\alunolimpo\AppData\Local\hermes\hermes-agent: remote: Co
+  Cloning repository (main) into C:\Users\alunolimpo\AppData\Local\hermes\hermes-agent: remote: Co
+  Cloning repository (main) into C:\Users\alunolimpo\AppData\Local\hermes\hermes-agent: remote: Co
+  Cloning repository (main) into C:\Users\alunolimpo\AppData\Local\hermes\hermes-agent: remote: Co
+  Cloning repository (main) into C:\Users\alunolimpo\AppData\Local\hermes\hermes-agent: remote: Co
+  Cloning repository (main) into C:\Users\alunolimpo\AppData\Local\hermes\hermes-agent: remote: Co
+  Cloning repository (main) into C:\Users\alunolimpo\AppData\Local\hermes\hermes-agent: remote: Co
+  Cloning repository (main) into C:\Users\alunolimpo\AppData\Local\hermes\hermes-agent: remote: Co
+  Cloning repository (main) into C:\Users\alunolimpo\AppData\Local\hermes\hermes-agent: remote: Co
+  Cloning repository (main) into C:\Users\alunolimpo\AppData\Local\hermes\hermes-agent: remote: Co
+  Cloning repository (main) into C:\Users\alunolimpo\AppData\Local\hermes\hermes-agent: remote: Co
+  Cloning repository (main) into C:\Users\alunolimpo\AppData\Local\hermes\hermes-agent: remote: Co
+  Cloning repository (main) into C:\Users\alunolimpo\AppData\Local\hermes\hermes-agent: remote: Co
+  Cloning repository (main) into C:\Users\alunolimpo\AppData\Local\hermes\hermes-agent: remote: Co
+  Cloning repository (main) into C:\Users\alunolimpo\AppData\Local\hermes\hermes-agent: remote: Co
+  Cloning repository (main) into C:\Users\alunolimpo\AppData\Local\hermes\hermes-agent: remote: Co
+  Cloning repository (main) into C:\Users\alunolimpo\AppData\Local\hermes\hermes-agent: remote: Co
+  Cloning repository (main) into C:\Users\alunolimpo\AppData\Local\hermes\hermes-agent: remote: Co
+  Cloning repository (main) into C:\Users\alunolimpo\AppData\Local\hermes\hermes-agent: remote: Co
+  Cloning repository (main) into C:\Users\alunolimpo\AppData\Local\hermes\hermes-agent: remote: Co
+  Cloning repository (main) into C:\Users\alunolimpo\AppData\Local\hermes\hermes-agent: remote: Co
+  Cloning repository (main) into C:\Users\alunolimpo\AppData\Local\hermes\hermes-agent: remote: Co
+  Cloning repository (main) into C:\Users\alunolimpo\AppData\Local\hermes\hermes-agent: remote: Co
+  Cloning repository (main) into C:\Users\alunolimpo\AppData\Local\hermes\hermes-agent: remote: Co
+  Cloning repository (main) into C:\Users\alunolimpo\AppData\Local\hermes\hermes-agent: remote: Co
+  Cloning repository (main) into C:\Users\alunolimpo\AppData\Local\hermes\hermes-agent: remote: Co
+  Cloning repository (main) into C:\Users\alunolimpo\AppData\Local\hermes\hermes-agent: remote: Co
+  Cloning repository (main) into C:\Users\alunolimpo\AppData\Local\hermes\hermes-agent: remote: Co
+  Cloning repository (main) into C:\Users\alunolimpo\AppData\Local\hermes\hermes-agent: remote: Co
+  Cloning repository (main) into C:\Users\alunolimpo\AppData\Local\hermes\hermes-agent: remote: Co
+  Cloning repository (main) into C:\Users\alunolimpo\AppData\Local\hermes\hermes-agent: remote: Co
+  Cloning repository (main) into C:\Users\alunolimpo\AppData\Local\hermes\hermes-agent: remote: Co
+  Cloning repository (main) into C:\Users\alunolimpo\AppData\Local\hermes\hermes-agent: remote: Co
+  Cloning repository (main) into C:\Users\alunolimpo\AppData\Local\hermes\hermes-agent: remote: Co
+  Cloning repository (main) into C:\Users\alunolimpo\AppData\Local\hermes\hermes-agent: remote: Co
+  Cloning repository (main) into C:\Users\alunolimpo\AppData\Local\hermes\hermes-agent: remote: Co
+  Cloning repository (main) into C:\Users\alunolimpo\AppData\Local\hermes\hermes-agent: remote: Co
+  Cloning repository (main) into C:\Users\alunolimpo\AppData\Local\hermes\hermes-agent: remote: Co
+  Cloning repository (main) into C:\Users\alunolimpo\AppData\Local\hermes\hermes-agent: remote: Co
+  Cloning repository (main) into C:\Users\alunolimpo\AppData\Local\hermes\hermes-agent: remote: Co
+  Cloning repository (main) into C:\Users\alunolimpo\AppData\Local\hermes\hermes-agent: remote: Co
+  Cloning repository (main) into C:\Users\alunolimpo\AppData\Local\hermes\hermes-agent: remote: Co
+  Cloning repository (main) into C:\Users\alunolimpo\AppData\Local\hermes\hermes-agent: remote: Co
+  Cloning repository (main) into C:\Users\alunolimpo\AppData\Local\hermes\hermes-agent: remote: Co
+  Cloning repository (main) into C:\Users\alunolimpo\AppData\Local\hermes\hermes-agent: remote: Co
+  Cloning repository (main) into C:\Users\alunolimpo\AppData\Local\hermes\hermes-agent: remote: Co
+  Cloning repository (main) into C:\Users\alunolimpo\AppData\Local\hermes\hermes-agent: remote: Co
+  Cloning repository (main) into C:\Users\alunolimpo\AppData\Local\hermes\hermes-agent: remote: Co
+  Cloning repository (main) into C:\Users\alunolimpo\AppData\Local\hermes\hermes-agent: remote: Co
+  Cloning repository (main) into C:\Users\alunolimpo\AppData\Local\hermes\hermes-agent: remote: Co
+  Cloning repository (main) into C:\Users\alunolimpo\AppData\Local\hermes\hermes-agent: remote: Co
+  Cloning repository (main) into C:\Users\alunolimpo\AppData\Local\hermes\hermes-agent: remote: Co
+  Cloning repository (main) into C:\Users\alunolimpo\AppData\Local\hermes\hermes-agent: remote: Co
+  Cloning repository (main) into C:\Users\alunolimpo\AppData\Local\hermes\hermes-agent: remote: Co
+  Cloning repository (main) into C:\Users\alunolimpo\AppData\Local\hermes\hermes-agent: remote: Co
+  Cloning repository (main) into C:\Users\alunolimpo\AppData\Local\hermes\hermes-agent: remote: Co
+  Cloning repository (main) into C:\Users\alunolimpo\AppData\Local\hermes\hermes-agent: remote: Co
+  Cloning repository (main) into C:\Users\alunolimpo\AppData\Local\hermes\hermes-agent: remote: Co
+  Cloning repository (main) into C:\Users\alunolimpo\AppData\Local\hermes\hermes-agent: remote: Co
+  Cloning repository (main) into C:\Users\alunolimpo\AppData\Local\hermes\hermes-agent: remote: Co
+  Cloning repository (main) into C:\Users\alunolimpo\AppData\Local\hermes\hermes-agent: remote: Co
+  Cloning repository (main) into C:\Users\alunolimpo\AppData\Local\hermes\hermes-agent: remote: Co
+  Cloning repository (main) into C:\Users\alunolimpo\AppData\Local\hermes\hermes-agent: remote: Co
+  Cloning repository (main) into C:\Users\alunolimpo\AppData\Local\hermes\hermes-agent: remote: Co
+  Cloning repository (main) into C:\Users\alunolimpo\AppData\Local\hermes\hermes-agent: remote: Co
+  Cloning repository (main) into C:\Users\alunolimpo\AppData\Local\hermes\hermes-agent: remote: Co
+  Cloning repository (main) into C:\Users\alunolimpo\AppData\Local\hermes\hermes-agent: remote: Co
+  Cloning repository (main) into C:\Users\alunolimpo\AppData\Local\hermes\hermes-agent: remote: Co
+  Cloning repository (main) into C:\Users\alunolimpo\AppData\Local\hermes\hermes-agent: remote: Co
+  Cloning repository (main) into C:\Users\alunolimpo\AppData\Local\hermes\hermes-agent: remote: Co
+  Cloning repository (main) into C:\Users\alunolimpo\AppData\Local\hermes\hermes-agent: remote: Co
+  Cloning repository (main) into C:\Users\alunolimpo\AppData\Local\hermes\hermes-agent: remote: Co
+  Cloning repository (main) into C:\Users\alunolimpo\AppData\Local\hermes\hermes-agent: remote: Co
+  Cloning repository (main) into C:\Users\alunolimpo\AppData\Local\hermes\hermes-agent: remote: Co
+  Cloning repository (main) into C:\Users\alunolimpo\AppData\Local\hermes\hermes-agent: remote: Co
+  Cloning repository (main) into C:\Users\alunolimpo\AppData\Local\hermes\hermes-agent: remote: Co
+  Cloning repository (main) into C:\Users\alunolimpo\AppData\Local\hermes\hermes-agent: remote: Co
+  Cloning repository (main) into C:\Users\alunolimpo\AppData\Local\hermes\hermes-agent: remote: Co
+  Cloning repository (main) into C:\Users\alunolimpo\AppData\Local\hermes\hermes-agent: remote: Co
+  Cloning repository (main) into C:\Users\alunolimpo\AppData\Local\hermes\hermes-agent: remote: Co
+  Cloning repository (main) into C:\Users\alunolimpo\AppData\Local\hermes\hermes-agent: remote: Co
+  Cloning repository (main) into C:\Users\alunolimpo\AppData\Local\hermes\hermes-agent: remote: Co
+  Cloning repository (main) into C:\Users\alunolimpo\AppData\Local\hermes\hermes-agent: remote: Co
+  Cloning repository (main) into C:\Users\alunolimpo\AppData\Local\hermes\hermes-agent: remote: Co
+  Cloning repository (main) into C:\Users\alunolimpo\AppData\Local\hermes\hermes-agent: remote: Co
+  Cloning repository (main) into C:\Users\alunolimpo\AppData\Local\hermes\hermes-agent: remote: Co
+  Cloning repository (main) into C:\Users\alunolimpo\AppData\Local\hermes\hermes-agent: remote: Co
+  Cloning repository (main) into C:\Users\alunolimpo\AppData\Local\hermes\hermes-agent: remote: Co
+  Cloning repository (main) into C:\Users\alunolimpo\AppData\Local\hermes\hermes-agent: remote: Co
+  Cloning repository (main) into C:\Users\alunolimpo\AppData\Local\hermes\hermes-agent: remote: Co
+  Cloning repository (main) into C:\Users\alunolimpo\AppData\Local\hermes\hermes-agent: remote: Co
+  Cloning repository (main) into C:\Users\alunolimpo\AppData\Local\hermes\hermes-agent: remote: Co
+  Cloning repository (main) into C:\Users\alunolimpo\AppData\Local\hermes\hermes-agent: remote: Co
+  Cloning repository (main) into C:\Users\alunolimpo\AppData\Local\hermes\hermes-agent: remote: Co
+  Cloning repository (main) into C:\Users\alunolimpo\AppData\Local\hermes\hermes-agent: remote: Co
+  Cloning repository (main) into C:\Users\alunolimpo\AppData\Local\hermes\hermes-agent: remote: Co
+  Cloning repository (main) into C:\Users\alunolimpo\AppData\Local\hermes\hermes-agent: remote: Co
+  Cloning repository (main) into C:\Users\alunolimpo\AppData\Local\hermes\hermes-agent: remote: Co
+  Cloning repository (main) into C:\Users\alunolimpo\AppData\Local\hermes\hermes-agent: remote: Co
+  Cloning repository (main) into C:\Users\alunolimpo\AppData\Local\hermes\hermes-agent: remote: Co
+  Cloning repository (main) into C:\Users\alunolimpo\AppData\Local\hermes\hermes-agent: remote: Co
+  Cloning repository (main) into C:\Users\alunolimpo\AppData\Local\hermes\hermes-agent: remote: Co
+  Cloning repository (main) into C:\Users\alunolimpo\AppData\Local\hermes\hermes-agent: remote: Co
+  Cloning repository (main) into C:\Users\alunolimpo\AppData\Local\hermes\hermes-agent: remote: Co
+  Cloning repository (main) into C:\Users\alunolimpo\AppData\Local\hermes\hermes-agent: remote: Co
+  Cloning repository (main) into C:\Users\alunolimpo\AppData\Local\hermes\hermes-agent: remote: Co
+  Cloning repository (main) into C:\Users\alunolimpo\AppData\Local\hermes\hermes-agent: remote: Co
+  Cloning repository (main) into C:\Users\alunolimpo\AppData\Local\hermes\hermes-agent: remote: Co
+  Cloning repository (main) into C:\Users\alunolimpo\AppData\Local\hermes\hermes-agent: remote: Co
+  Cloning repository (main) into C:\Users\alunolimpo\AppData\Local\hermes\hermes-agent: remote: Co
+  Cloning repository (main) into C:\Users\alunolimpo\AppData\Local\hermes\hermes-agent: remote: Co
+  Cloning repository (main) into C:\Users\alunolimpo\AppData\Local\hermes\hermes-agent: remote: Co
+  Cloning repository (main) into C:\Users\alunolimpo\AppData\Local\hermes\hermes-agent: remote: Co
+  Cloning repository (main) into C:\Users\alunolimpo\AppData\Local\hermes\hermes-agent: remote: Co
+  Cloning repository (main) into C:\Users\alunolimpo\AppData\Local\hermes\hermes-agent: remote: Co
+  Cloning repository (main) into C:\Users\alunolimpo\AppData\Local\hermes\hermes-agent: remote: Co
+  Cloning repository (main) into C:\Users\alunolimpo\AppData\Local\hermes\hermes-agent: remote: Co
+  Cloning repository (main) into C:\Users\alunolimpo\AppData\Local\hermes\hermes-agent: remote: Co
+  Cloning repository (main) into C:\Users\alunolimpo\AppData\Local\hermes\hermes-agent: remote: Co
+  Cloning repository (main) into C:\Users\alunolimpo\AppData\Local\hermes\hermes-agent: remote: Co
+  Cloning repository (main) into C:\Users\alunolimpo\AppData\Local\hermes\hermes-agent: remote: Co
+  Cloning repository (main) into C:\Users\alunolimpo\AppData\Local\hermes\hermes-agent: remote: Co
+  Cloning repository (main) into C:\Users\alunolimpo\AppData\Local\hermes\hermes-agent: remote: Co
+  Cloning repository (main) into C:\Users\alunolimpo\AppData\Local\hermes\hermes-agent: remote: Co
+  Cloning repository (main) into C:\Users\alunolimpo\AppData\Local\hermes\hermes-agent: remote: Co
+  Cloning repository (main) into C:\Users\alunolimpo\AppData\Local\hermes\hermes-agent: remote: Co
+  Cloning repository (main) into C:\Users\alunolimpo\AppData\Local\hermes\hermes-agent: remote: Co
+  Cloning repository (main) into C:\Users\alunolimpo\AppData\Local\hermes\hermes-agent: remote: Co
+  Cloning repository (main) into C:\Users\alunolimpo\AppData\Local\hermes\hermes-agent: remote: Co
+  Cloning repository (main) into C:\Users\alunolimpo\AppData\Local\hermes\hermes-agent: remote: Co
+  Cloning repository (main) into C:\Users\alunolimpo\AppData\Local\hermes\hermes-agent: remote: Co
+  Cloning repository (main) into C:\Users\alunolimpo\AppData\Local\hermes\hermes-agent: remote: Co
+  Cloning repository (main) into C:\Users\alunolimpo\AppData\Local\hermes\hermes-agent: remote: Co
+  Cloning repository (main) into C:\Users\alunolimpo\AppData\Local\hermes\hermes-agent: remote: Co
+  Cloning repository (main) into C:\Users\alunolimpo\AppData\Local\hermes\hermes-agent: remote: Co
+  Cloning repository (main) into C:\Users\alunolimpo\AppData\Local\hermes\hermes-agent: remote: Co
+  Cloning repository (main) into C:\Users\alunolimpo\AppData\Local\hermes\hermes-agent: remote: Co
+  Cloning repository (main) into C:\Users\alunolimpo\AppData\Local\hermes\hermes-agent: Receiving 
+  Cloning repository (main) into C:\Users\alunolimpo\AppData\Local\hermes\hermes-agent: Receiving 
+  Cloning repository (main) into C:\Users\alunolimpo\AppData\Local\hermes\hermes-agent: Receiving 
+  Cloning repository (main) into C:\Users\alunolimpo\AppData\Local\hermes\hermes-agent: Receiving 
+  Cloning repository (main) into C:\Users\alunolimpo\AppData\Local\hermes\hermes-agent: Receiving 
+  Cloning repository (main) into C:\Users\alunolimpo\AppData\Local\hermes\hermes-agent: Receiving 
+  Cloning repository (main) into C:\Users\alunolimpo\AppData\Local\hermes\hermes-agent: Receiving 
+  Cloning repository (main) into C:\Users\alunolimpo\AppData\Local\hermes\hermes-agent: Receiving 
+  Cloning repository (main) into C:\Users\alunolimpo\AppData\Local\hermes\hermes-agent: Receiving 
+  Cloning repository (main) into C:\Users\alunolimpo\AppData\Local\hermes\hermes-agent: Receiving 
+  Cloning repository (main) into C:\Users\alunolimpo\AppData\Local\hermes\hermes-agent: Receiving 
+  Cloning repository (main) into C:\Users\alunolimpo\AppData\Local\hermes\hermes-agent: Receiving 
+  Cloning repository (main) into C:\Users\alunolimpo\AppData\Local\hermes\hermes-agent: Receiving 
+  Cloning repository (main) into C:\Users\alunolimpo\AppData\Local\hermes\hermes-agent: Receiving 
+  Cloning repository (main) into C:\Users\alunolimpo\AppData\Local\hermes\hermes-agent: Receiving 
+  Cloning repository (main) into C:\Users\alunolimpo\AppData\Local\hermes\hermes-agent: Receiving 
+  Cloning repository (main) into C:\Users\alunolimpo\AppData\Local\hermes\hermes-agent: Receiving 
+  Cloning repository (main) into C:\Users\alunolimpo\AppData\Local\hermes\hermes-agent: Receiving 
+  Cloning repository (main) into C:\Users\alunolimpo\AppData\Local\hermes\hermes-agent: Receiving 
+  Cloning repository (main) into C:\Users\alunolimpo\AppData\Local\hermes\hermes-agent: Receiving 
+  Cloning repository (main) into C:\Users\alunolimpo\AppData\Local\hermes\hermes-agent: Receiving 
+  Cloning repository (main) into C:\Users\alunolimpo\AppData\Local\hermes\hermes-agent: Receiving 
+  Cloning repository (main) into C:\Users\alunolimpo\AppData\Local\hermes\hermes-agent: Receiving 
+  Cloning repository (main) into C:\Users\alunolimpo\AppData\Local\hermes\hermes-agent: Receiving 
+  Cloning repository (main) into C:\Users\alunolimpo\AppData\Local\hermes\hermes-agent: Receiving 
+  Cloning repository (main) into C:\Users\alunolimpo\AppData\Local\hermes\hermes-agent: Receiving 
+  Cloning repository (main) into C:\Users\alunolimpo\AppData\Local\hermes\hermes-agent: Receiving 
+  Cloning repository (main) into C:\Users\alunolimpo\AppData\Local\hermes\hermes-agent: Receiving 
+  Cloning repository (main) into C:\Users\alunolimpo\AppData\Local\hermes\hermes-agent: Receiving 
+  Cloning repository (main) into C:\Users\alunolimpo\AppData\Local\hermes\hermes-agent: Receiving 
+  Cloning repository (main) into C:\Users\alunolimpo\AppData\Local\hermes\hermes-agent: Receiving 
+  Cloning repository (main) into C:\Users\alunolimpo\AppData\Local\hermes\hermes-agent: Receiving 
+  Cloning repository (main) into C:\Users\alunolimpo\AppData\Local\hermes\hermes-agent: Receiving 
+  Cloning repository (main) into C:\Users\alunolimpo\AppData\Local\hermes\hermes-agent: Receiving 
+  Cloning repository (main) into C:\Users\alunolimpo\AppData\Local\hermes\hermes-agent: Receiving 
+  Cloning repository (main) into C:\Users\alunolimpo\AppData\Local\hermes\hermes-agent: Receiving 
+  Cloning repository (main) into C:\Users\alunolimpo\AppData\Local\hermes\hermes-agent: Receiving 
+  Cloning repository (main) into C:\Users\alunolimpo\AppData\Local\hermes\hermes-agent: Receiving 
+  Cloning repository (main) into C:\Users\alunolimpo\AppData\Local\hermes\hermes-agent: Receiving 
+  Cloning repository (main) into C:\Users\alunolimpo\AppData\Local\hermes\hermes-agent: Receiving 
+  Cloning repository (main) into C:\Users\alunolimpo\AppData\Local\hermes\hermes-agent: Receiving 
+  Cloning repository (main) into C:\Users\alunolimpo\AppData\Local\hermes\hermes-agent: Receiving 
+  Cloning repository (main) into C:\Users\alunolimpo\AppData\Local\hermes\hermes-agent: Receiving 
+  Cloning repository (main) into C:\Users\alunolimpo\AppData\Local\hermes\hermes-agent: Receiving 
+  Cloning repository (main) into C:\Users\alunolimpo\AppData\Local\hermes\hermes-agent: Receiving 
+  Cloning repository (main) into C:\Users\alunolimpo\AppData\Local\hermes\hermes-agent: Receiving 
+  Cloning repository (main) into C:\Users\alunolimpo\AppData\Local\hermes\hermes-agent: Receiving 
+  Cloning repository (main) into C:\Users\alunolimpo\AppData\Local\hermes\hermes-agent: Receiving 
+  Cloning repository (main) into C:\Users\alunolimpo\AppData\Local\hermes\hermes-agent: Receiving 
+  Cloning repository (main) into C:\Users\alunolimpo\AppData\Local\hermes\hermes-agent: Receiving 
+  Cloning repository (main) into C:\Users\alunolimpo\AppData\Local\hermes\hermes-agent: Receiving 
+  Cloning repository (main) into C:\Users\alunolimpo\AppData\Local\hermes\hermes-agent: Receiving 
+  Cloning repository (main) into C:\Users\alunolimpo\AppData\Local\hermes\hermes-agent: Receiving 
+  Cloning repository (main) into C:\Users\alunolimpo\AppData\Local\hermes\hermes-agent: Receiving 
+  Cloning repository (main) into C:\Users\alunolimpo\AppData\Local\hermes\hermes-agent: Receiving 
+  Cloning repository (main) into C:\Users\alunolimpo\AppData\Local\hermes\hermes-agent: Receiving 
+  Cloning repository (main) into C:\Users\alunolimpo\AppData\Local\hermes\hermes-agent: Receiving 
+  Cloning repository (main) into C:\Users\alunolimpo\AppData\Local\hermes\hermes-agent: Receiving 
+  Cloning repository (main) into C:\Users\alunolimpo\AppData\Local\hermes\hermes-agent: Receiving 
+  Cloning repository (main) into C:\Users\alunolimpo\AppData\Local\hermes\hermes-agent: Receiving 
+  Cloning repository (main) into C:\Users\alunolimpo\AppData\Local\hermes\hermes-agent: Receiving 
+  Cloning repository (main) into C:\Users\alunolimpo\AppData\Local\hermes\hermes-agent: Receiving 
+  Cloning repository (main) into C:\Users\alunolimpo\AppData\Local\hermes\hermes-agent: Receiving 
+  Cloning repository (main) into C:\Users\alunolimpo\AppData\Local\hermes\hermes-agent: Receiving 
+  Cloning repository (main) into C:\Users\alunolimpo\AppData\Local\hermes\hermes-agent: Receiving 
+  Cloning repository (main) into C:\Users\alunolimpo\AppData\Local\hermes\hermes-agent: Receiving 
+  Cloning repository (main) into C:\Users\alunolimpo\AppData\Local\hermes\hermes-agent: Receiving 
+  Cloning repository (main) into C:\Users\alunolimpo\AppData\Local\hermes\hermes-agent: Receiving 
+  Cloning repository (main) into C:\Users\alunolimpo\AppData\Local\hermes\hermes-agent: Receiving 
+  Cloning repository (main) into C:\Users\alunolimpo\AppData\Local\hermes\hermes-agent: Receiving 
+  Cloning repository (main) into C:\Users\alunolimpo\AppData\Local\hermes\hermes-agent: Receiving 
+  Cloning repository (main) into C:\Users\alunolimpo\AppData\Local\hermes\hermes-agent: Receiving 
+  Cloning repository (main) into C:\Users\alunolimpo\AppData\Local\hermes\hermes-agent: Receiving 
+  Cloning repository (main) into C:\Users\alunolimpo\AppData\Local\hermes\hermes-agent: Receiving 
+  Cloning repository (main) into C:\Users\alunolimpo\AppData\Local\hermes\hermes-agent: Receiving 
+  Cloning repository (main) into C:\Users\alunolimpo\AppData\Local\hermes\hermes-agent: Receiving 
+  Cloning repository (main) into C:\Users\alunolimpo\AppData\Local\hermes\hermes-agent: Receiving 
+  Cloning repository (main) into C:\Users\alunolimpo\AppData\Local\hermes\hermes-agent: Receiving 
+  Cloning repository (main) into C:\Users\alunolimpo\AppData\Local\hermes\hermes-agent: Receiving 
+  Cloning repository (main) into C:\Users\alunolimpo\AppData\Local\hermes\hermes-agent: Receiving 
+  Cloning repository (main) into C:\Users\alunolimpo\AppData\Local\hermes\hermes-agent: Receiving 
+  Cloning repository (main) into C:\Users\alunolimpo\AppData\Local\hermes\hermes-agent: Receiving 
+  Cloning repository (main) into C:\Users\alunolimpo\AppData\Local\hermes\hermes-agent: Receiving 
+  Cloning repository (main) into C:\Users\alunolimpo\AppData\Local\hermes\hermes-agent: Receiving 
+  Cloning repository (main) into C:\Users\alunolimpo\AppData\Local\hermes\hermes-agent: Receiving 
+  Cloning repository (main) into C:\Users\alunolimpo\AppData\Local\hermes\hermes-agent: Receiving 
+  Cloning repository (main) into C:\Users\alunolimpo\AppData\Local\hermes\hermes-agent: Receiving 
+  Cloning repository (main) into C:\Users\alunolimpo\AppData\Local\hermes\hermes-agent: Receiving 
+  Cloning repository (main) into C:\Users\alunolimpo\AppData\Local\hermes\hermes-agent: Receiving 
+  Cloning repository (main) into C:\Users\alunolimpo\AppData\Local\hermes\hermes-agent: Receiving 
+  Cloning repository (main) into C:\Users\alunolimpo\AppData\Local\hermes\hermes-agent: Receiving 
+  Cloning repository (main) into C:\Users\alunolimpo\AppData\Local\hermes\hermes-agent: Receiving 
+  Cloning repository (main) into C:\Users\alunolimpo\AppData\Local\hermes\hermes-agent: Receiving 
+  Cloning repository (main) into C:\Users\alunolimpo\AppData\Local\hermes\hermes-agent: Receiving 
+  Cloning repository (main) into C:\Users\alunolimpo\AppData\Local\hermes\hermes-agent: Receiving 
+  Cloning repository (main) into C:\Users\alunolimpo\AppData\Local\hermes\hermes-agent: Receiving 
+  Cloning repository (main) into C:\Users\alunolimpo\AppData\Local\hermes\hermes-agent: Receiving 
+  Cloning repository (main) into C:\Users\alunolimpo\AppData\Local\hermes\hermes-agent: Receiving 
+  Cloning repository (main) into C:\Users\alunolimpo\AppData\Local\hermes\hermes-agent: Receiving 
+  Cloning repository (main) into C:\Users\alunolimpo\AppData\Local\hermes\hermes-agent: Receiving 
+  Cloning repository (main) into C:\Users\alunolimpo\AppData\Local\hermes\hermes-agent: Receiving 
+  Cloning repository (main) into C:\Users\alunolimpo\AppData\Local\hermes\hermes-agent: Receiving 
+  Cloning repository (main) into C:\Users\alunolimpo\AppData\Local\hermes\hermes-agent: Receiving 
+  Cloning repository (main) into C:\Users\alunolimpo\AppData\Local\hermes\hermes-agent: Receiving 
+  Cloning repository (main) into C:\Users\alunolimpo\AppData\Local\hermes\hermes-agent: Receiving 
+  Cloning repository (main) into C:\Users\alunolimpo\AppData\Local\hermes\hermes-agent: remote: To
+  Cloning repository (main) into C:\Users\alunolimpo\AppData\Local\hermes\hermes-agent: Receiving 
+  Cloning repository (main) into C:\Users\alunolimpo\AppData\Local\hermes\hermes-agent: Receiving 
+  Cloning repository (main) into C:\Users\alunolimpo\AppData\Local\hermes\hermes-agent: Resolving 
+  Cloning repository (main) into C:\Users\alunolimpo\AppData\Local\hermes\hermes-agent: Resolving 
+  Cloning repository (main) into C:\Users\alunolimpo\AppData\Local\hermes\hermes-agent: Resolving 
+  Cloning repository (main) into C:\Users\alunolimpo\AppData\Local\hermes\hermes-agent: Resolving 
+  Cloning repository (main) into C:\Users\alunolimpo\AppData\Local\hermes\hermes-agent: Resolving 
+  Cloning repository (main) into C:\Users\alunolimpo\AppData\Local\hermes\hermes-agent: Resolving 
+  Cloning repository (main) into C:\Users\alunolimpo\AppData\Local\hermes\hermes-agent: Resolving 
+  Cloning repository (main) into C:\Users\alunolimpo\AppData\Local\hermes\hermes-agent: Resolving 
+  Cloning repository (main) into C:\Users\alunolimpo\AppData\Local\hermes\hermes-agent: Resolving 
+  Cloning repository (main) into C:\Users\alunolimpo\AppData\Local\hermes\hermes-agent: Resolving 
+  Cloning repository (main) into C:\Users\alunolimpo\AppData\Local\hermes\hermes-agent: Resolving 
+  Cloning repository (main) into C:\Users\alunolimpo\AppData\Local\hermes\hermes-agent: Resolving 
+  Cloning repository (main) into C:\Users\alunolimpo\AppData\Local\hermes\hermes-agent: Resolving 
+  Cloning repository (main) into C:\Users\alunolimpo\AppData\Local\hermes\hermes-agent: Resolving 
+  Cloning repository (main) into C:\Users\alunolimpo\AppData\Local\hermes\hermes-agent: Resolving 
+  Cloning repository (main) into C:\Users\alunolimpo\AppData\Local\hermes\hermes-agent: Resolving 
+  Cloning repository (main) into C:\Users\alunolimpo\AppData\Local\hermes\hermes-agent: Resolving 
+  Cloning repository (main) into C:\Users\alunolimpo\AppData\Local\hermes\hermes-agent: Resolving 
+  Cloning repository (main) into C:\Users\alunolimpo\AppData\Local\hermes\hermes-agent: Resolving 
+  Cloning repository (main) into C:\Users\alunolimpo\AppData\Local\hermes\hermes-agent: Resolving 
+  Cloning repository (main) into C:\Users\alunolimpo\AppData\Local\hermes\hermes-agent: Resolving 
+  Cloning repository (main) into C:\Users\alunolimpo\AppData\Local\hermes\hermes-agent: Resolving 
+  Cloning repository (main) into C:\Users\alunolimpo\AppData\Local\hermes\hermes-agent: Resolving 
+  Cloning repository (main) into C:\Users\alunolimpo\AppData\Local\hermes\hermes-agent: Resolving 
+  Cloning repository (main) into C:\Users\alunolimpo\AppData\Local\hermes\hermes-agent: Resolving 
+  Cloning repository (main) into C:\Users\alunolimpo\AppData\Local\hermes\hermes-agent: Resolving 
+  Cloning repository (main) into C:\Users\alunolimpo\AppData\Local\hermes\hermes-agent: Resolving 
+  Cloning repository (main) into C:\Users\alunolimpo\AppData\Local\hermes\hermes-agent: Resolving 
+  Cloning repository (main) into C:\Users\alunolimpo\AppData\Local\hermes\hermes-agent: Resolving 
+  Cloning repository (main) into C:\Users\alunolimpo\AppData\Local\hermes\hermes-agent: Resolving 
+  Cloning repository (main) into C:\Users\alunolimpo\AppData\Local\hermes\hermes-agent: Resolving 
+  Cloning repository (main) into C:\Users\alunolimpo\AppData\Local\hermes\hermes-agent: Resolving 
+  Cloning repository (main) into C:\Users\alunolimpo\AppData\Local\hermes\hermes-agent: Resolving 
+  Cloning repository (main) into C:\Users\alunolimpo\AppData\Local\hermes\hermes-agent: Resolving 
+  Cloning repository (main) into C:\Users\alunolimpo\AppData\Local\hermes\hermes-agent: Resolving 
+  Cloning repository (main) into C:\Users\alunolimpo\AppData\Local\hermes\hermes-agent: Resolving 
+  Cloning repository (main) into C:\Users\alunolimpo\AppData\Local\hermes\hermes-agent: Resolving 
+  Cloning repository (main) into C:\Users\alunolimpo\AppData\Local\hermes\hermes-agent: Resolving 
+  Cloning repository (main) into C:\Users\alunolimpo\AppData\Local\hermes\hermes-agent: Resolving 
+  Cloning repository (main) into C:\Users\alunolimpo\AppData\Local\hermes\hermes-agent: Resolving 
+  Cloning repository (main) into C:\Users\alunolimpo\AppData\Local\hermes\hermes-agent: Resolving 
+  Cloning repository (main) into C:\Users\alunolimpo\AppData\Local\hermes\hermes-agent: Resolving 
+  Cloning repository (main) into C:\Users\alunolimpo\AppData\Local\hermes\hermes-agent: Resolving 
+  Cloning repository (main) into C:\Users\alunolimpo\AppData\Local\hermes\hermes-agent: Resolving 
+  Cloning repository (main) into C:\Users\alunolimpo\AppData\Local\hermes\hermes-agent: Resolving 
+  Cloning repository (main) into C:\Users\alunolimpo\AppData\Local\hermes\hermes-agent: Resolving 
+  Cloning repository (main) into C:\Users\alunolimpo\AppData\Local\hermes\hermes-agent: Resolving 
+  Cloning repository (main) into C:\Users\alunolimpo\AppData\Local\hermes\hermes-agent: Resolving 
+  Cloning repository (main) into C:\Users\alunolimpo\AppData\Local\hermes\hermes-agent: Resolving 
+  Cloning repository (main) into C:\Users\alunolimpo\AppData\Local\hermes\hermes-agent: Resolving 
+  Cloning repository (main) into C:\Users\alunolimpo\AppData\Local\hermes\hermes-agent: Resolving 
+  Cloning repository (main) into C:\Users\alunolimpo\AppData\Local\hermes\hermes-agent: Resolving 
+  Cloning repository (main) into C:\Users\alunolimpo\AppData\Local\hermes\hermes-agent: Resolving 
+  Cloning repository (main) into C:\Users\alunolimpo\AppData\Local\hermes\hermes-agent: Resolving 
+  Cloning repository (main) into C:\Users\alunolimpo\AppData\Local\hermes\hermes-agent: Resolving 
+  Cloning repository (main) into C:\Users\alunolimpo\AppData\Local\hermes\hermes-agent: Resolving 
+  Cloning repository (main) into C:\Users\alunolimpo\AppData\Local\hermes\hermes-agent: Resolving 
+  Cloning repository (main) into C:\Users\alunolimpo\AppData\Local\hermes\hermes-agent: Resolving 
+  Cloning repository (main) into C:\Users\alunolimpo\AppData\Local\hermes\hermes-agent: Resolving 
+  Cloning repository (main) into C:\Users\alunolimpo\AppData\Local\hermes\hermes-agent: Resolving 
+  Cloning repository (main) into C:\Users\alunolimpo\AppData\Local\hermes\hermes-agent: Resolving 
+  Cloning repository (main) into C:\Users\alunolimpo\AppData\Local\hermes\hermes-agent: Resolving 
+  Cloning repository (main) into C:\Users\alunolimpo\AppData\Local\hermes\hermes-agent: Resolving 
+  Cloning repository (main) into C:\Users\alunolimpo\AppData\Local\hermes\hermes-agent: Resolving 
+  Cloning repository (main) into C:\Users\alunolimpo\AppData\Local\hermes\hermes-agent: Resolving 
+  Cloning repository (main) into C:\Users\alunolimpo\AppData\Local\hermes\hermes-agent: Resolving 
+  Cloning repository (main) into C:\Users\alunolimpo\AppData\Local\hermes\hermes-agent: Resolving 
+  Cloning repository (main) into C:\Users\alunolimpo\AppData\Local\hermes\hermes-agent: Resolving 
+  Cloning repository (main) into C:\Users\alunolimpo\AppData\Local\hermes\hermes-agent: Resolving 
+  Cloning repository (main) into C:\Users\alunolimpo\AppData\Local\hermes\hermes-agent: Resolving 
+  Cloning repository (main) into C:\Users\alunolimpo\AppData\Local\hermes\hermes-agent: Resolving 
+  Cloning repository (main) into C:\Users\alunolimpo\AppData\Local\hermes\hermes-agent: Resolving 
+  Cloning repository (main) into C:\Users\alunolimpo\AppData\Local\hermes\hermes-agent: Resolving 
+  Cloning repository (main) into C:\Users\alunolimpo\AppData\Local\hermes\hermes-agent: Resolving 
+  Cloning repository (main) into C:\Users\alunolimpo\AppData\Local\hermes\hermes-agent: Resolving 
+  Cloning repository (main) into C:\Users\alunolimpo\AppData\Local\hermes\hermes-agent: Resolving 
+  Cloning repository (main) into C:\Users\alunolimpo\AppData\Local\hermes\hermes-agent: Resolving 
+  Cloning repository (main) into C:\Users\alunolimpo\AppData\Local\hermes\hermes-agent: Resolving 
+  Cloning repository (main) into C:\Users\alunolimpo\AppData\Local\hermes\hermes-agent: Resolving 
+  Cloning repository (main) into C:\Users\alunolimpo\AppData\Local\hermes\hermes-agent: Resolving 
+  Cloning repository (main) into C:\Users\alunolimpo\AppData\Local\hermes\hermes-agent: Resolving 
+  Cloning repository (main) into C:\Users\alunolimpo\AppData\Local\hermes\hermes-agent: Resolving 
+  Cloning repository (main) into C:\Users\alunolimpo\AppData\Local\hermes\hermes-agent: Resolving 
+  Cloning repository (main) into C:\Users\alunolimpo\AppData\Local\hermes\hermes-agent: Resolving 
+  Cloning repository (main) into C:\Users\alunolimpo\AppData\Local\hermes\hermes-agent: Resolving 
+  Cloning repository (main) into C:\Users\alunolimpo\AppData\Local\hermes\hermes-agent: Resolving 
+  Cloning repository (main) into C:\Users\alunolimpo\AppData\Local\hermes\hermes-agent: Resolving 
+  Cloning repository (main) into C:\Users\alunolimpo\AppData\Local\hermes\hermes-agent: Resolving 
+  Cloning repository (main) into C:\Users\alunolimpo\AppData\Local\hermes\hermes-agent: Resolving 
+  Cloning repository (main) into C:\Users\alunolimpo\AppData\Local\hermes\hermes-agent: Resolving 
+  Cloning repository (main) into C:\Users\alunolimpo\AppData\Local\hermes\hermes-agent: Resolving 
+  Cloning repository (main) into C:\Users\alunolimpo\AppData\Local\hermes\hermes-agent: Resolving 
+  Cloning repository (main) into C:\Users\alunolimpo\AppData\Local\hermes\hermes-agent: Resolving 
+  Cloning repository (main) into C:\Users\alunolimpo\AppData\Local\hermes\hermes-agent: Resolving 
+  Cloning repository (main) into C:\Users\alunolimpo\AppData\Local\hermes\hermes-agent: Resolving 
+  Cloning repository (main) into C:\Users\alunolimpo\AppData\Local\hermes\hermes-agent: Resolving 
+  Cloning repository (main) into C:\Users\alunolimpo\AppData\Local\hermes\hermes-agent: Resolving 
+  Cloning repository (main) into C:\Users\alunolimpo\AppData\Local\hermes\hermes-agent: Resolving 
+  Cloning repository (main) into C:\Users\alunolimpo\AppData\Local\hermes\hermes-agent: Resolving 
+  Cloning repository (main) into C:\Users\alunolimpo\AppData\Local\hermes\hermes-agent: Resolving 
+  Cloning repository (main) into C:\Users\alunolimpo\AppData\Local\hermes\hermes-agent: Resolving 
+  Cloning repository (main) into C:\Users\alunolimpo\AppData\Local\hermes\hermes-agent: Resolving 
+  Cloning repository (main) into C:\Users\alunolimpo\AppData\Local\hermes\hermes-agent: Resolving 
+  Cloning repository (main) into C:\Users\alunolimpo\AppData\Local\hermes\hermes-agent: Resolving 
+  Cloning repository (main) into C:\Users\alunolimpo\AppData\Local\hermes\hermes-agent: Resolving 
+  Cloning repository (main) into C:\Users\alunolimpo\AppData\Local\hermes\hermes-agent: Resolving 
+  Cloning repository (main) into C:\Users\alunolimpo\AppData\Local\hermes\hermes-agent: Resolving 
+  Cloning repository (main) into C:\Users\alunolimpo\AppData\Local\hermes\hermes-agent: Resolving 
+  Cloning repository (main) into C:\Users\alunolimpo\AppData\Local\hermes\hermes-agent: Resolving 
+  Cloning repository (main) into C:\Users\alunolimpo\AppData\Local\hermes\hermes-agent: Resolving 
+  Cloning repository (main) into C:\Users\alunolimpo\AppData\Local\hermes\hermes-agent: Resolving 
+  Cloning repository (main) into C:\Users\alunolimpo\AppData\Local\hermes\hermes-agent: Resolving 
+  Cloning repository (main) into C:\Users\alunolimpo\AppData\Local\hermes\hermes-agent: Resolving 
+  Cloning repository (main) into C:\Users\alunolimpo\AppData\Local\hermes\hermes-agent: Resolving 
+  Cloning repository (main) into C:\Users\alunolimpo\AppData\Local\hermes\hermes-agent: Resolving 
+  Cloning repository (main) into C:\Users\alunolimpo\AppData\Local\hermes\hermes-agent: Resolving 
+  Cloning repository (main) into C:\Users\alunolimpo\AppData\Local\hermes\hermes-agent: Resolving 
+                                                                                                  
+-> Fetching v1.0.8
+-> Checking out v1.0.8 (attempt 1 of 2)
+[OK] Hermes Agent cloned
+-> downloading uv 0.13.5 (win32-x64)
+-> Downloading Python 3.14
+[OK] bootstrap Python ready; PM prepares the dependency environment
+-> Installing dependencies (hash-verified via uv.lock)
+[OK] dependencies installed
+[OK] config prepared in C:\Users\alunolimpo\AppData\Local\hermes
+-> Building the hermes command and apps
+[OK] app products and hermes command ready
+-> Publishing the hermes command
+[OK] hermes command installed at C:\Users\alunolimpo\AppData\Local\hermes\bin
+[OK] Hermes Agent install complete (pinned a6a705983d77be85fa50121eb5f7768f4f6c321d). Run: hermes
+
+  [..] Conferindo a instalação
+  [ok] O Hermes abre: Hermes Agent v1.0.8 (2026.9.24) ┬╖ stable
+  [ok] Peças do Hermes conferidas
+  [ok] O comando hermes vai funcionar nas próximas janelas do PowerShell
+
+  [..] Deixando tudo pronto para o primeiro uso
+  [ok] O Hermes vai pedir sua licença antes de ações arriscadas
+  [ok] Mensagens do Hermes em português
+  [ok] Habilidade boas-vindas instalada
+  [ok] Habilidade cerebro instalada
+  [ok] Habilidade recall-and-claim-verification instalada
+  [ok] Habilidade measurement-validity instalada
+  [ok] Cérebro baixado
+
+
+  [..] Conferindo se o Hermes já conversa com uma inteligência artificial
+  [..] Abra aistudio.google.com/apikey, entre com sua conta Google e clique em criar chave.
+  [..] Copie a chave e cole aqui (botão direito do mouse). Ela não aparece na tela enquanto você 
+cola: é normal.
+  [..] Testando uma conversa de verdade
+  [..] O Google recusou a chave. Confira se copiou a chave inteira em aistudio.google.com/apikey.
+  [ok] Tudo instalado. Falta só conectar sua conta, o que fazemos juntos na oficina.
+  [ok] Mande um print desta tela para o Rafael, no privado.

@@ -1,0 +1,10 @@
+{
+  "variant": "limpo",
+  "image": "win25-vs2026",
+  "os_caption": "Microsoft Windows Server 2025 Datacenter",
+  "download_mb_total": 2062.0,
+  "wall_min": 15.1,
+  "profile_disk_mb": 4892.0,
+  "finished": true,
+  "queda": "queda_inicio=17:01:17 queda_efetiva=False queda_fim=17:02:48"
+}

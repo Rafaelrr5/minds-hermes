@@ -1,0 +1,9 @@
+jsonl 0 · db 0 · current 0 · embedded 0
+backend: lexical only (pip install fastembed numpy)
+added 4129c0824471fe6d  [perfil]
+search: 'enfermagem'   (lexical, device iad20-gt1018-74b9a49b-842c-4c22-9d45-5ef5a15e2eaa-b2dcfa9768f3)
+------------------------------------------------------------------------
+  1. [1.050] Ana estuda enfermagem e não gosta de jargão técnico
+     4129c0824471fe6d · perfil · trust 0.50 · used 0x · 2026-12-22
+
+CEREBRO_OK /Users/aluno/.cortex

@@ -1,0 +1,2 @@
+queda_inicio=16:59:10
+queda_fim=17:00:40

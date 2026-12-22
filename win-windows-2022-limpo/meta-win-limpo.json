@@ -1,0 +1,10 @@
+{
+  "variant": "limpo",
+  "image": "win22",
+  "os_caption": "Microsoft Windows Server 2022 Datacenter",
+  "download_mb_total": 2103.0,
+  "wall_min": 13.0,
+  "profile_disk_mb": 4918.0,
+  "finished": true,
+  "queda": "queda_inicio=17:01:14 queda_efetiva=False queda_fim=17:02:44"
+}
